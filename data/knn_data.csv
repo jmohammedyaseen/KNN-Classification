@@ -1,0 +1,11 @@
+study_hours,sleep_hours,result
+1,5,Fail
+2,6,Fail
+3,5,Fail
+4,7,Fail
+5,8,Pass
+6,7,Pass
+7,8,Pass
+8,7,Pass
+9,8,Pass
+10,9,Pass
